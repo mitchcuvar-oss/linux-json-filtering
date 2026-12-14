@@ -1,0 +1,5 @@
+[
+  {"tool": "Checksum Viewer", "description": "Compare file hashes", "flags": ["-m", "-v"]},
+  {"tool": "Policy Reader", "description": "Display password policy", "flags": ["-p"]},
+  {"tool": "Event Viewer", "description": "Read event summaries", "flags": ["-more"]}
+]
